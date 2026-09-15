@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+    <title>Nath Favour — Systems & Autonomous Agents Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            colors: {
+              shell: '#000000',
+              surface: '#161412',
+              'surface-alt': '#1C1917',
+              brand: '#6366F1',
+              kylrix: '#EC4899',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+        background-color: #000000;
+        color-scheme: dark;
+      }
+      body {
+        background-color: #000000;
+        color: #F5F2ED;
+        overflow-x: hidden;
+      }
+      ::selection {
+        background-color: rgba(236, 72, 153, 0.35);
+        color: #ffffff;
+      }
+      @media print {
+        @page {
+          size: A4 portrait;
+          margin: 0;
+        }
+        body, html {
+          background-color: #000000 !important;
+          color: #F5F2ED !important;
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+        [data-pdf-ignore] {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#000000] text-[#F5F2ED] antialiased selection:bg-pink-500/30">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
